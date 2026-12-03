@@ -30,7 +30,7 @@
 
 ## 2. Catálogo
 
-El 00, el 01, el 02, el 03, el 04, el 05, el 06, el 07, el 08, el 09, el 10 y el 11 están publicados. El último directorio, el 12, sigue vacío con `.gitkeep` y en **Pendiente**.
+Los 13 esquemas están publicados.
 
 ### Base
 
@@ -56,7 +56,7 @@ El 00, el 01, el 02, el 03, el 04, el 05, el 06, el 07, el 08, el 09, el 10 y el
 - [x] **09 · extension-navegador-ts** — `esquemas/extension-navegador-ts/` — Extensión de navegador · TypeScript — **Hecho**
 - [x] **10 · etl-datos-python** — `esquemas/etl-datos-python/` — Datos/ETL · Python — **Hecho**
 - [x] **11 · servidor-mcp-python** — `esquemas/servidor-mcp-python/` — Servidor MCP · Python — **Hecho**
-- [ ] **12 · iac-aws** — `esquemas/iac-aws/` — Infraestructura AWS · CDK Python (datos, IA y automatización) — **Pendiente**
+- [x] **12 · iac-aws** — `esquemas/iac-aws/` — Infraestructura AWS · CDK Python (datos, IA y automatización) — **Hecho**
 
 ## 3. Definición de hecho
 
