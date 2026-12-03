@@ -15,6 +15,7 @@ No es un *scaffolder*: no genera código ni configuraciones. Fija estructura, no
 | [cli-python](esquemas/cli-python/README.md) | CLI | Python · argparse · hatchling | 10 | Referencia (sin UI) |
 | [escritorio-tkinter-python](esquemas/escritorio-tkinter-python/README.md) | Escritorio | Python · Tkinter · ttk | 10 | Olivar Tkinter (ttk + Abel) |
 | [api-http-python](esquemas/api-http-python/README.md) | API HTTP | Python · FastAPI · PostgreSQL | 10 | Referencia (sin UI) |
+| [bot-telegram-python](esquemas/bot-telegram-python/README.md) | Bot | Python · PTB · SQLite | 10 | Referencia (sin UI) |
 
 El resto del catálogo está planificado en [TODO.md](TODO.md).
 
@@ -46,8 +47,9 @@ Las diferencias entre esquemas se resumen aquí; no se documentan regla por regl
 | cli-python | Sin UI: puntos visuales `N/A`; contrato `stdout`/`stderr` y códigos `0`/`1`/`2`/`130` | El caso de uso no tiene interfaz |
 | escritorio-tkinter-python | Interfaz de escritorio: Olivar se aplica con `ttk` y Abel TTF, no con CSS | Tkinter no usa CSS |
 | api-http-python | Sin UI: puntos visuales `N/A`; API versionada, problem+json y PostgreSQL | El caso de uso no tiene interfaz |
+| bot-telegram-python | Sin UI: puntos visuales `N/A`; idempotencia de `update_id` y SQLite | La interfaz es el chat de Telegram |
 
-Los esquemas 01, 02 y 04 no tienen interfaz: marcan `N/A` los puntos visuales y llevan la copia de Olivar como referencia. El 03 aplica Olivar con un binding `ttk` y Abel en TTF. Las excepciones notables se añadirán a esta tabla al publicar cada esquema.
+Los esquemas 01, 02, 04 y 05 no tienen interfaz: marcan `N/A` los puntos visuales y llevan la copia de Olivar como referencia. El 03 aplica Olivar con un binding `ttk` y Abel en TTF. Las excepciones notables se añadirán a esta tabla al publicar cada esquema.
 
 ## Usar un esquema
 
@@ -81,7 +83,8 @@ Crea antes la carpeta de destino. Si el proyecto ya existe, **el comando sobresc
 │  ├─ lambda-aws-python/          # esquema publicado
 │  ├─ cli-python/                 # esquema publicado
 │  ├─ escritorio-tkinter-python/  # esquema publicado
-│  └─ api-http-python/            # esquema publicado
+│  ├─ api-http-python/            # esquema publicado
+│  └─ bot-telegram-python/        # esquema publicado
 └─ sistema-visual-normalizado/    # copia inicial de Olivar
 ```
 
