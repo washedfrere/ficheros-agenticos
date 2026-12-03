@@ -63,7 +63,7 @@ Si el repositorio contiene una única Lambda, se mantiene la misma separación d
 
 | Carpeta | Contiene | No contiene |
 |---|---|---|
-| `src/funciones/<nombre>/` | Handler, caso de uso y adaptadores de esa función | Reglas de dominio reutilizables |
+| `src/funciones/<nombre>/` | Handler, caso de uso, modelos de entrada y salida y adaptadores de esa función | Reglas de dominio reutilizables |
 | `src/dominio/` | Modelos, reglas y puertos; Python puro | `boto3`, red, variables de entorno |
 | `src/comun/` | Funciones puras sin dominio: fechas, serialización, validación genérica | Reglas de negocio, AWS |
 | `infra/` | CDK: stacks, constructos, permisos y configuración | Código de runtime |

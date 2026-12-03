@@ -14,7 +14,7 @@ Qué decide: cuándo un módulo es demasiado grande, cuándo una función hace d
 | Símbolos públicos | 1 | 5 | Funciones y clases exportadas por módulo |
 | `handler.py` | — | 80 líneas | Entrada, salida y traducción de errores |
 
-El mínimo de 40 no obliga a rellenar: avisa de que un módulo diminuto suele ser un fragmento artificial. `__init__.py`, configuración, `infra/app.py`, código generado y fixtures están exentos del mínimo y sujetos al máximo.
+El mínimo de 40 no obliga a rellenar: avisa de que un módulo diminuto suele ser un fragmento artificial. `__init__.py`, configuración, `infra/app.py`, `handler.py` (entrada), código generado y fixtures están exentos del mínimo y sujetos al máximo.
 
 ## Una responsabilidad
 

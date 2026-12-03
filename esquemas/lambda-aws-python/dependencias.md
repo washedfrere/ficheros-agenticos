@@ -43,7 +43,7 @@ Criterios mínimos, todos obligatorios:
 | `ruff` | Desarrollo | Formato y lint |
 | `mypy` | Desarrollo | Tipos |
 | `pip-audit` | Desarrollo | Auditoría de dependencias |
-| `aws-cdk-lib` + `constructs` | Infraestructura | Definición de la infraestructura |
+| `aws-cdk-lib` + `constructs` + CDK CLI (Node) | Infraestructura | Definición y síntesis de la infraestructura |
 
 `pydantic` solo se instala si se valida en la frontera; si no, se usan `dataclass` y validación manual. `aws-lambda-powertools` no se incluye por defecto: si se necesita, entra por el procedimiento y se mide el impacto.
 

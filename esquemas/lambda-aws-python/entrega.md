@@ -47,7 +47,7 @@ Un bloque Markdown de 20 líneas como máximo, sin código completo ni narració
 - **Resultado:** `procesar_pedido` valida el evento y publica el pedido en SQS.
 - **Cambios:** `src/funciones/procesar_pedido/handler.py` — entrada; `casos_uso.py` — publicación; `pruebas/unidad/prueba_handler.py` — dos casos.
 - **Decisiones:** se valida en el handler y no en el caso de uso para que el dominio reciba un modelo ya comprobado.
-- **Comprobaciones:** `uv run pytest` → 24 passed; `uv run ruff check .` → sin errores; `uv run cdk synth` → template generado.
+- **Comprobaciones:** `uv run pytest` → 24 passed; `uv run ruff check .` → sin errores; `npx cdk synth` → template generado.
 - **Aceptación:** 13/15; `N/A` en interfaz (sin UI) y en datos personales (no aplica).
 - **Pendiente:** falta la prueba de humo en la cuenta de AWS; queda para el siguiente PR.
 ```

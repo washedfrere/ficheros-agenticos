@@ -51,7 +51,7 @@ Qué decide: cómo se llama cada cosa. Un nombre debe decir qué es y para qué 
 - Singular para un elemento, plural para una colección: `pedido` / `pedidos`; `linea` / `lineas`.
 - La unidad va en el nombre cuando no es obvia: `tiempo_ms`, `tamano_bytes`, `precio_centimos`.
 - Prefijos húngaros prohibidos: `str_nombre`, `lista_lineas`, `obj_pedido`. Sufijos `Impl`, `Manager`, `Helper` también.
-- Longitud entre 2 y 4 palabras y menos de 32 caracteres.
+- Longitud entre 2 y 4 palabras y menos de 32 caracteres en variables, funciones y clases. Los nombres de prueba pueden ser más largos para describir el comportamiento.
 - En clases, solo la primera letra del acrónimo: `HttpCliente`, `UrlPedido`. En constantes, todas: `URL_BASE`.
 - Mismo concepto, mismo nombre en todo el proyecto. Se registra en el glosario.
 - Los nombres de `boto3` y de los eventos AWS se quedan en inglés en la frontera; se traducen a modelos en español al entrar al dominio.

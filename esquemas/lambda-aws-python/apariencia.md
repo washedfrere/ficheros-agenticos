@@ -111,11 +111,12 @@ class ErrorDeDominio(Exception):
 ## CDK
 
 - Python con tipos; un stack por entorno o dominio, constructos reutilizables en `infra/constructos/`.
+- El CLI de CDK es una herramienta **Node**; `aws-cdk-lib` es la librería Python. Se invoca con `npx cdk` o con el CLI instalado, no con `uv run`.
 - Cuenta, región y nombres se leen del contexto o de variables; nunca se hardcodean.
 - Los permisos IAM se declaran con el recurso mínimo, no con `*`.
 - `RemovalPolicy` y `auto_delete_objects` se declaran de forma explícita.
 - Los secretos no se pasan por parámetros de synth ni por variables de entorno en claro.
-- `cdk synth` debe pasar sin avisos de credenciales ni de recursos sin política.
+- `npx cdk synth` debe pasar sin avisos de credenciales ni de recursos sin política.
 
 ## Interfaz
 
@@ -158,4 +159,4 @@ def handler(evento: dict[str, object], contexto: object) -> dict[str, object]:
 - [ ] Sin `Any`, `# type: ignore` sin motivo, `print` ni `except` desnudos.
 - [ ] El registro es JSON, sin datos personales y con `request_id`.
 - [ ] El handler es fino y los clientes se crean fuera de él.
-- [ ] `cdk synth` pasa y no hay cuentas, regiones ni secretos hardcodeados.
+- [ ] `npx cdk synth` pasa y no hay cuentas, regiones ni secretos hardcodeados.

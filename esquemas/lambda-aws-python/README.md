@@ -101,7 +101,7 @@ El agente recorre esta lista antes de dar una tarea por terminada. Si un punto n
 - [ ] No hay secretos en el código ni en el historial, y `.env.example` no contiene valores.
 - [ ] Los datos personales se minimizan, no aparecen en registros ni en eventos completos y tienen retención definida.
 - [ ] Las pruebas cubren reglas, handler, errores y regresiones, y el umbral de cobertura se cumple.
-- [ ] Pasan `uv run ruff check .`, `uv run ruff format --check .`, `uv run mypy src`, `uv run pytest` y `uv run cdk synth`.
+- [ ] Pasan `uv run ruff check .`, `uv run ruff format --check .`, `uv run mypy src`, `uv run pytest` y `npx cdk synth`.
 - [ ] El informe de entrega está completo y sus comprobaciones coinciden con el estado final.
 
 ## Informe de entrega

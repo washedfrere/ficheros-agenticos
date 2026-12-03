@@ -109,7 +109,7 @@ def prueba_procesa_un_pedido_valido() -> None:
 ```bash
 uv run pytest
 uv run pytest --cov
-uv run cdk synth
+npx cdk synth
 ```
 
 La CI ejecuta pruebas y cobertura; un fallo bloquea la fusión. `cdk synth` se ejecuta en el mismo pipeline para detectar permisos o recursos inválidos.
