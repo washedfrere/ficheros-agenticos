@@ -35,6 +35,10 @@ Los 13 esquemas están publicados.
 - El repositorio se versiona globalmente; los esquemas no llevan versión propia.
 - Un workflow global valida Markdown y enlaces. No hay CI por esquema.
 
+## Sistema visual
+
+El tema estándar del catálogo es **Olivar**. La copia inicial vive en [`sistema-visual-normalizado/`](sistema-visual-normalizado/) y su documento en [`sistema-visual.md`](sistema-visual-normalizado/sistema-visual.md). Cada esquema lleva su propia copia y no se edita desde los proyectos.
+
 ## Estándar común
 
 Todos los esquemas comparten los mismos **15 puntos de aceptación** de intención: estructura, tamaño de ficheros y funciones, cabeceras, nombres, imports, tokens visuales, dependencias, secretos, datos personales, pruebas, comandos y entrega.

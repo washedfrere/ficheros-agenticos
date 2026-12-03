@@ -71,7 +71,7 @@ esquema/
 ├─ testing.md
 ├─ entrega.md
 └─ sistema-visual-normalizado/
-   ├─ SKILL.md
+   ├─ sistema-visual.md
    ├─ tokens.css
    ├─ fuentes.css
    ├─ fonts/
@@ -82,7 +82,7 @@ esquema/
 
 Este esquema **no tiene interfaz**. `sistema-visual-normalizado/` se copia como referencia de marca para que el proyecto pueda generar documentación, capturas o una futura UI coherente, pero no se aplica CSS, no se cargan tokens y no se usan componentes.
 
-Si en el futuro el proyecto incorpora una interfaz web, se aplica Olivar tal y como se describe en [`SKILL.md`](sistema-visual-normalizado/SKILL.md) y se revisan los puntos visuales de la lista de aceptación, que hoy se marcan `N/A`.
+Si en el futuro el proyecto incorpora una interfaz web, se aplica Olivar tal y como se describe en [`sistema-visual.md`](sistema-visual-normalizado/sistema-visual.md) y se revisan los puntos visuales de la lista de aceptación, que hoy se marcan `N/A`.
 
 ## Lista de aceptación
 

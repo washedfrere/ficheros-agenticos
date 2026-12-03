@@ -1,16 +1,10 @@
----
-name: sistema-visual-personal
-description: 'Sistema visual Olivar para apps web y PWA: define tokens CSS, tipografía Abel, componentes, accesibilidad y metadatos PWA sobre una paleta terrosa con acentos fríos. Úsalo al crear o rediseñar interfaces para mantener una identidad coherente entre proyectos.'
-whenToUse: 'Carga esta skill cuando inicies una app o pantalla nueva, definas paleta y tipografía, construyas botones, paneles, HUD o tablas, o revises contraste y coherencia visual entre proyectos.'
----
-
-# Sistema visual personal — Olivar
+# Sistema visual normalizado — Olivar
 
 **Olivar** es un sistema de diseño *dark-first* pensado para interfaces web. Se apoya en un fondo profundo `#2f2604`, superficies por capas en tonos oliva y arcilla, y un conjunto de acentos con función propia: el acento azul para enlaces e interacción, el verde primario para acciones principales, y los estados de éxito, peligro y aviso. La tipografía **Abel**, junto con los radios de 10, 11 y 18 px y la píldora de los controles, aporta coherencia a cualquier interfaz, panel de administración, juego o herramienta que adopte estos tokens.
 
 La regla principal es que **los componentes usan tokens, nunca colores literales nuevos**. Si hace falta un tono adicional, se deriva del token correspondiente con `color-mix()` o se documenta explícitamente como extensión del sistema.
 
-> Archivos de apoyo del skill: `tokens.css` (bloque `:root`), `fuentes.css` y `fonts/` (si hay fuentes autoalojadas) y `licencias/` (textos legales).
+> Archivos de apoyo del sistema: `tokens.css` (bloque `:root`), `fuentes.css` y `fonts/` (si hay fuentes autoalojadas) y `licencias/` (textos legales).
 
 ---
 
@@ -27,7 +21,7 @@ La regla principal es que **los componentes usan tokens, nunca colores literales
 
 ## 2. Tokens canónicos
 
-Copia este bloque en el CSS global (`:root`) antes de escribir componentes. El mismo bloque se incluye como `tokens.css` junto al skill.
+Copia este bloque en el CSS global (`:root`) antes de escribir componentes. El mismo bloque se incluye como `tokens.css` junto a este documento.
 
 ```css
 :root {
@@ -265,7 +259,7 @@ Todos los pares de texto y estados de la tabla cumplen 4,5:1 sobre `--superficie
 
 ### Carga de la fuente
 
-El skill incluye las fuentes autoalojadas en `fonts/` y sus declaraciones en `fuentes.css`. Copia `fonts/` y `fuentes.css` junto a `tokens.css`, y carga `fuentes.css` antes de los estilos de componentes.
+El sistema incluye las fuentes autoalojadas en `fonts/` y sus declaraciones en `fuentes.css`. Copia `fonts/` y `fuentes.css` junto a `tokens.css`, y carga `fuentes.css` antes de los estilos de componentes.
 
 ```css
 @font-face {

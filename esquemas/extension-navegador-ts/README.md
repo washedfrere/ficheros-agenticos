@@ -71,7 +71,7 @@ esquema/
 ├─ testing.md
 ├─ entrega.md
 └─ sistema-visual-normalizado/
-   ├─ SKILL.md
+   ├─ sistema-visual.md
    ├─ tokens.css
    ├─ fuentes.css
    ├─ fonts/

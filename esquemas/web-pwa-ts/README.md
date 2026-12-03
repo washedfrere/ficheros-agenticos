@@ -67,7 +67,7 @@ esquema/
 ├─ testing.md
 ├─ entrega.md
 └─ sistema-visual-normalizado/
-   ├─ SKILL.md
+   ├─ sistema-visual.md
    ├─ tokens.css
    ├─ fuentes.css
    ├─ fonts/
@@ -76,7 +76,7 @@ esquema/
 
 ## Sistema visual
 
-`sistema-visual-normalizado/` contiene **Olivar**, el tema estándar del esquema: tokens CSS, tipografía **Abel** autoalojada, recetas de componentes, reglas de accesibilidad y metadatos PWA. Se lee antes de escribir cualquier vista; el detalle está en [`SKILL.md`](sistema-visual-normalizado/SKILL.md).
+`sistema-visual-normalizado/` contiene **Olivar**, el tema estándar del esquema: tokens CSS, tipografía **Abel** autoalojada, recetas de componentes, reglas de accesibilidad y metadatos PWA. Se lee antes de escribir cualquier vista; el detalle está en [`sistema-visual.md`](sistema-visual-normalizado/sistema-visual.md).
 
 Reglas que el agente no puede saltarse:
 

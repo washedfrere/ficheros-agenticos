@@ -70,7 +70,7 @@ esquema/
 ├─ testing.md
 ├─ entrega.md
 └─ sistema-visual-normalizado/
-   ├─ SKILL.md
+   ├─ sistema-visual.md
    ├─ tokens.css
    ├─ fuentes.css
    ├─ fonts/
@@ -81,7 +81,7 @@ esquema/
 
 Este esquema **no tiene interfaz gráfica**. La interfaz es la terminal: texto, códigos de salida y, si se justifica, color ANSI. `sistema-visual-normalizado/` se copia como referencia de marca para documentación o una futura UI, pero no se aplican tokens ni CSS.
 
-Si el proyecto incorpora una interfaz web, se aplica Olivar según [`SKILL.md`](sistema-visual-normalizado/SKILL.md) y se revisan los puntos visuales, que hoy se marcan `N/A`.
+Si el proyecto incorpora una interfaz web, se aplica Olivar según [`sistema-visual.md`](sistema-visual-normalizado/sistema-visual.md) y se revisan los puntos visuales, que hoy se marcan `N/A`.
 
 ## Lista de aceptación
 
