@@ -30,7 +30,7 @@
 
 ## 2. Catálogo
 
-El 00, el 01, el 02 y el 03 están publicados. Los otros nueve directorios siguen vacíos con `.gitkeep` y en **Pendiente**.
+El 00, el 01, el 02, el 03 y el 04 están publicados. Los otros ocho directorios siguen vacíos con `.gitkeep` y en **Pendiente**.
 
 ### Base
 
@@ -45,7 +45,7 @@ El 00, el 01, el 02 y el 03 están publicados. Los otros nueve directorios sigue
 
 ### Prioridad alta
 
-- [ ] **04 · api-http-python** — `esquemas/api-http-python/` — API HTTP · Python/FastAPI — **Pendiente**
+- [x] **04 · api-http-python** — `esquemas/api-http-python/` — API HTTP · Python/FastAPI — **Hecho**
 - [ ] **05 · bot-telegram-python** — `esquemas/bot-telegram-python/` — Bot · Python/Telegram — **Pendiente**
 - [ ] **06 · tarea-programada-python** — `esquemas/tarea-programada-python/` — Automatización programada · Python — **Pendiente**
 - [ ] **07 · sitio-contenido-ts** — `esquemas/sitio-contenido-ts/` — Sitio de contenido · TypeScript — **Pendiente**
