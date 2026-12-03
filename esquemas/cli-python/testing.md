@@ -40,7 +40,7 @@ La suite obligatoria es unidad + integración. El humo se ejecuta antes de publi
 | `src/<paquete>/comandos/` | 85 % | 80 % |
 | `src/` completo | 85 % | 80 % |
 
-Se excluyen `__init__.py`, configuración, `cli.py` y código generado. El umbral se configura en `pyproject.toml` y rompe la CI; no se baja para que pase un *pull request*.
+Se excluyen `__init__.py`, configuración y código generado. El umbral se configura en `pyproject.toml` y rompe la CI; no se baja para que pase un *pull request*.
 
 ## Estructura de una prueba
 

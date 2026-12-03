@@ -42,10 +42,6 @@ Cuatro grupos, separados por una línea en blanco y ordenados por Ruff (isort):
 4. Relativos del propio paquete.
 
 ```python
-from pathlib import Path
-
-import httpx
-
 from dominio.importacion import filtrar_lineas
 from dominio.modelos import OpcionesImportacion
 from adaptadores.csv import LectorCsv
