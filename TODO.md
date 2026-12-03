@@ -16,7 +16,7 @@
 
 ## 1. Decisiones de arranque
 
-- [ ] **Aprobar este TODO.** Pendiente de revisión.
+- [x] **Aprobar este TODO.** Aprobado por el usuario.
 - [x] **Sin andamiaje ejecutable.** El esquema es un estándar de estilo y estructura, no un *scaffolder*; el código depende de cada proyecto.
 - [x] **Sin `LICENSE` por esquema.** La licencia es del repositorio general.
 - [x] **15 puntos de intención**, con los comandos adaptados al stack de cada esquema.
@@ -30,12 +30,12 @@
 
 ## 2. Catálogo
 
-Los doce directorios nuevos existen vacíos con `.gitkeep`; el 00 sigue en la raíz. Todos los esquemas están en **Pendiente**.
+El 00 ya está en `esquemas/web-pwa-ts/` y publicado. Los otros doce directorios siguen vacíos con `.gitkeep` y en **Pendiente**.
 
 ### Base
 
-- [ ] **00 · web-pwa-ts** — raíz, destino `esquemas/web-pwa-ts/` — Web/PWA · TypeScript — **Pendiente**
-  - Es el conjunto actual de la raíz; se consolida el primero y será el único publicado al inicio.
+- [x] **00 · web-pwa-ts** — `esquemas/web-pwa-ts/` — Web/PWA · TypeScript — **Hecho**
+  - Consolidado y publicado; es el esquema de referencia.
 
 ### Propios
 
@@ -80,7 +80,7 @@ Aplica a cada esquema, sin excepción.
 - Enlaces rotos al mover los documentos de la raíz al 00: comprobar antes de cerrar.
 - README global tentado de listar esquemas no publicados: solo entran los cerrados.
 
-## 5. Primer paso tras el ok
+## 5. Primer paso (completado)
 
 Consolidar el 00 como esquema documental:
 
