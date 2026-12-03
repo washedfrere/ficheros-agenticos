@@ -2,7 +2,7 @@
 
 [![Documentación](https://github.com/washedfrere/ficheros-agenticos/actions/workflows/docs.yml/badge.svg)](https://github.com/washedfrere/ficheros-agenticos/actions/workflows/docs.yml)
 
-Catálogo de esquemas documentales para que cualquier agente de IA —Cursor, Copilot, Claude Code, Aider o un script propio— genere código con un estilo predecible. Cada esquema es una base completa y autocontenida para un tipo de proyecto: se copia su carpeta en la raíz del proyecto y se aplica el estándar.
+Catálogo de esquemas documentales para que cualquier agente de IA —Cursor, Copilot, Claude Code, Aider o un script propio— genere código con un estilo predecible. Cada esquema es una base completa y autocontenida para un tipo de proyecto: se copia su contenido en la raíz del proyecto y se aplica el estándar.
 
 No es un *scaffolder*: no genera código ni configuraciones. Fija estructura, nombres, comentarios, formato, dependencias, pruebas y entrega. El andamiaje depende de cada proyecto.
 
@@ -37,11 +37,13 @@ Las diferencias entre esquemas se resumen aquí; no se documentan regla por regl
 
 | Esquema | Desviación | Motivo |
 |---|---|---|
-| web-pwa-ts | Ninguna: usa los comandos de su stack (`pnpm`, Vitest) | Es el esquema de referencia |
+| web-pwa-ts | Sin desviaciones | Es el esquema de referencia |
 
 Los esquemas sin interfaz marcarán `N/A` los puntos visuales y llevarán la copia de referencia. Tkinter sustituirá CSS por un binding `ttk` y Abel en TTF. Las excepciones notables se añadirán a esta tabla al publicar cada esquema.
 
 ## Usar un esquema
+
+Copia el contenido en un proyecto nuevo:
 
 ```bash
 cp -R esquemas/web-pwa-ts/. ../proyecto/
@@ -53,7 +55,7 @@ En PowerShell:
 Copy-Item .\esquemas\web-pwa-ts\* ..\proyecto\ -Recurse -Force
 ```
 
-Si el proyecto ya tiene `README.md`, se fusiona el índice al principio en lugar de sobrescribirlo.
+Crea antes la carpeta de destino. Si el proyecto ya existe, **el comando sobrescribe** `README.md` y cualquier documento con el mismo nombre: copia solo lo que falte y fusiona el índice al principio.
 
 ## Estructura del repositorio
 
@@ -62,6 +64,10 @@ Si el proyecto ya tiene `README.md`, se fusiona el índice al principio en lugar
 ├─ README.md                      # este catálogo
 ├─ TODO.md                        # plan y estado de los 13 esquemas
 ├─ LICENSE
+├─ .github/
+│  ├─ scripts/check-links.mjs
+│  └─ workflows/docs.yml
+├─ .markdownlint-cli2.jsonc
 ├─ esquemas/
 │  └─ web-pwa-ts/                 # esquema publicado
 └─ sistema-visual-normalizado/    # copia inicial de Olivar

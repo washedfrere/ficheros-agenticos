@@ -1,6 +1,6 @@
 # Ficheros Agénticos — Esquema web/PWA (TypeScript)
 
-Base documental autocontenida para proyectos web y PWA en TypeScript. Define la estructura, el estilo y las convenciones que debe seguir un agente; **no incluye andamiaje ejecutable**: el código, las dependencias y la configuración los decide cada proyecto. Se copia esta carpeta en la raíz del proyecto y se aplica el estándar.
+Base documental autocontenida para proyectos web y PWA en TypeScript. Define la estructura, el estilo y las convenciones que debe seguir un agente; **no incluye andamiaje ejecutable**: el código, las dependencias y la configuración los decide cada proyecto. Se copia el contenido de esta carpeta en la raíz del proyecto y se aplica el estándar.
 
 Este esquema forma parte del catálogo [Ficheros Agénticos](https://github.com/washedfrere/ficheros-agenticos). El repositorio se versiona globalmente; el esquema no lleva versión propia.
 
@@ -114,7 +114,7 @@ El formato completo, las reglas y un ejemplo están en [`entrega.md`](entrega.md
 
 ## Copiar el esquema
 
-Desde dentro de la carpeta del esquema:
+Copia el contenido en un proyecto nuevo:
 
 ```bash
 cp -R ./. /ruta/al/proyecto/
@@ -126,7 +126,7 @@ En PowerShell:
 Copy-Item .\* ..\proyecto\ -Recurse -Force
 ```
 
-Si el proyecto ya tiene `README.md`, no se sobrescribe: se fusiona el índice al principio. El resto de documentos no colisiona y el sistema visual se copia completo.
+Crea antes la carpeta de destino. Si el proyecto ya existe, **no lances el comando tal cual**: sobrescribe `README.md` y cualquier documento con el mismo nombre. Copia solo los que falten y fusiona el índice del README al principio. El sistema visual se copia completo.
 
 ## Mantenimiento
 
