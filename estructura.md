@@ -32,11 +32,12 @@ raiz/
 │  ├─ comun/                       # utilidades puras sin dominio
 │  └─ infraestructura/             # red, almacenamiento, servicios externos
 ├─ public/                         # se sirve tal cual: iconos, manifest, favicon
-├─ pruebas/                        # integración y extremo a extremo
+├─ pruebas/                        # integración, extremo a extremo y apoyo
 ├─ scripts/                        # automatización de desarrollo
 ├─ docs/
-│  └─ adr/                         # decisiones: 0001-titulo.md
-└─ sistema-visual-normalizado/     # copia de solo lectura, si hay interfaz
+│  ├─ adr/                         # decisiones: 0001-titulo.md
+│  └─ incidentes/                  # solo si se copia seguridad.md
+└─ sistema-visual-normalizado/     # tema Olivar, copia de solo lectura
 ```
 
 ### Variante mínima
@@ -53,7 +54,7 @@ raiz/
 └─ scripts/
 ```
 
-La variante mínima conserva las reglas de profundidad, nombres y colocación; elimina `app/`, `public/` y el sistema visual.
+La variante mínima conserva las reglas de profundidad, nombres y colocación; elimina `app/`, `public/` y el tema Olivar.
 
 ## Límites
 
@@ -73,10 +74,11 @@ La variante mínima conserva las reglas de profundidad, nombres y colocación; e
 | `src/comun/` | Funciones puras sin dominio: fechas, formato, validación genérica | Reglas de negocio, acceso a red |
 | `src/infraestructura/` | Implementaciones de red, almacenamiento y servicios externos | Decisiones de presentación |
 | `public/` | Ficheros que se sirven sin transformar | Código fuente, imágenes que importa un componente |
-| `pruebas/` | Integración y extremo a extremo | Pruebas unitarias |
+| `pruebas/` | Integración, extremo a extremo y constructores de apoyo | Pruebas unitarias |
 | `scripts/` | Automatización puntual o de desarrollo | Código de la aplicación |
 | `docs/adr/` | Decisiones con fecha y alternativas | Documentación de API generada |
-| `sistema-visual-normalizado/` | Copia íntegra del sistema visual | Cambios locales |
+| `docs/incidentes/` | Incidentes de seguridad, si se copia `seguridad.md` | Registro rutinario |
+| `sistema-visual-normalizado/` | Copia íntegra del tema Olivar | Cambios locales |
 
 ## Dirección de dependencias
 

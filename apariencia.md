@@ -11,7 +11,7 @@ Qué decide: el aspecto del código y los detalles que no encajan en los demás 
 - Empaquetado: Vite.
 - Formato: Prettier; lint: ESLint + typescript-eslint.
 - Pruebas: Vitest.
-- Estilos: CSS plano con tokens del sistema visual.
+- Estilos: CSS plano con tokens de Olivar (`sistema-visual-normalizado/`).
 
 Si el proyecto usa otro stack, se reescribe esta sección y los ejemplos; las reglas de estructura, tamaño, nombres y comentarios no cambian.
 
@@ -112,7 +112,7 @@ export class ErrorDeDominio extends Error {
 
 ## CSS e interfaz
 
-- Solo tokens de `sistema-visual-normalizado/tokens.css`. Ningún hexadecimal, `rgb()` ni nombre de color fuera de `:root`.
+- Solo tokens de **Olivar** (`sistema-visual-normalizado/tokens.css`). Ningún hexadecimal, `rgb()` ni nombre de color fuera de `:root`.
 - Tonos nuevos con `color-mix()` sobre un token existente, nunca inventados.
 - Sin estilos en línea salvo variables dinámicas de posición o tamaño.
 - Clases en `kebab-case`, BEM ligero: `tarjeta`, `tarjeta__titulo`, `boton--peligro`.
@@ -152,4 +152,4 @@ const total = lineas.reduce(
 - [ ] Imports agrupados, ordenados y sin comodines.
 - [ ] Sin `any`, `@ts-ignore`, `!` ni `catch` vacíos.
 - [ ] Sin `console.log` fuera del módulo de registro.
-- [ ] La interfaz usa solo tokens y cumple accesibilidad.
+- [ ] La interfaz usa solo tokens de Olivar y cumple accesibilidad.
