@@ -21,6 +21,7 @@ No es un *scaffolder*: no genera código ni configuraciones. Fija estructura, no
 | [libreria-python](esquemas/libreria-python/README.md) | Librería | Python · hatchling · PyPI | 10 | Referencia (sin UI) |
 | [extension-navegador-ts](esquemas/extension-navegador-ts/README.md) | Extensión | TypeScript · WXT · MV3 | 10 | Olivar |
 | [etl-datos-python](esquemas/etl-datos-python/README.md) | Datos/ETL | Python · pandas · DuckDB | 10 | Referencia (sin UI) |
+| [servidor-mcp-python](esquemas/servidor-mcp-python/README.md) | Servidor MCP | Python · MCP · FastMCP | 10 | Referencia (sin UI) |
 
 El resto del catálogo está planificado en [TODO.md](TODO.md).
 
@@ -58,8 +59,9 @@ Las diferencias entre esquemas se resumen aquí; no se documentan regla por regl
 | libreria-python | Sin UI: puntos visuales `N/A`; API pública con semver y matriz 3.11–3.13 | No hay interfaz |
 | extension-navegador-ts | Entrypoints de WXT en inglés; permisos mínimos y Shadow DOM para contenido ajeno | Nombres de plataforma y aislamiento del navegador |
 | etl-datos-python | Sin UI: puntos visuales `N/A`; contratos, idempotencia y linaje | No hay interfaz |
+| servidor-mcp-python | Sin UI: puntos visuales `N/A`; `stdout` reservado al protocolo y tools tipadas | No hay interfaz |
 
-Los esquemas 01, 02, 04, 05, 06, 08 y 10 no tienen interfaz: marcan `N/A` los puntos visuales y llevan la copia de Olivar como referencia. El 03 aplica Olivar con un binding `ttk` y Abel en TTF; el 07 y el 09 lo aplican con CSS. Las excepciones notables se añadirán a esta tabla al publicar cada esquema.
+Los esquemas 01, 02, 04, 05, 06, 08, 10 y 11 no tienen interfaz: marcan `N/A` los puntos visuales y llevan la copia de Olivar como referencia. El 03 aplica Olivar con un binding `ttk` y Abel en TTF; el 07 y el 09 lo aplican con CSS. Las excepciones notables se añadirán a esta tabla al publicar cada esquema.
 
 ## Usar un esquema
 
@@ -99,7 +101,8 @@ Crea antes la carpeta de destino. Si el proyecto ya existe, **el comando sobresc
 │  ├─ sitio-contenido-ts/         # esquema publicado
 │  ├─ libreria-python/            # esquema publicado
 │  ├─ extension-navegador-ts/     # esquema publicado
-│  └─ etl-datos-python/           # esquema publicado
+│  ├─ etl-datos-python/           # esquema publicado
+│  └─ servidor-mcp-python/        # esquema publicado
 └─ sistema-visual-normalizado/    # copia inicial de Olivar
 ```
 
