@@ -12,6 +12,7 @@ No es un *scaffolder*: no genera código ni configuraciones. Fija estructura, no
 |---|---|---|---|---|
 | [web-pwa-ts](esquemas/web-pwa-ts/README.md) | Web y PWA | TypeScript · Vite · Vitest | 10 | Olivar |
 | [lambda-aws-python](esquemas/lambda-aws-python/README.md) | Lambda AWS | Python · CDK · pytest | 10 | Referencia (sin UI) |
+| [cli-python](esquemas/cli-python/README.md) | CLI | Python · argparse · hatchling | 10 | Referencia (sin UI) |
 
 El resto del catálogo está planificado en [TODO.md](TODO.md).
 
@@ -40,8 +41,9 @@ Las diferencias entre esquemas se resumen aquí; no se documentan regla por regl
 |---|---|---|
 | web-pwa-ts | Sin desviaciones | Es el esquema de referencia |
 | lambda-aws-python | Sin UI: los puntos visuales se marcan `N/A`; comandos Python con `uv`; infraestructura CDK Python | El caso de uso no tiene interfaz |
+| cli-python | Sin UI: puntos visuales `N/A`; contrato `stdout`/`stderr` y códigos `0`/`1`/`2`/`130` | El caso de uso no tiene interfaz |
 
-El esquema 01 no tiene interfaz: marca `N/A` los puntos visuales y lleva la copia de Olivar como referencia. Tkinter sustituirá CSS por un binding `ttk` y Abel en TTF. Las excepciones notables se añadirán a esta tabla al publicar cada esquema.
+Los esquemas 01 y 02 no tienen interfaz: marcan `N/A` los puntos visuales y llevan la copia de Olivar como referencia. Tkinter sustituirá CSS por un binding `ttk` y Abel en TTF. Las excepciones notables se añadirán a esta tabla al publicar cada esquema.
 
 ## Usar un esquema
 
@@ -72,7 +74,8 @@ Crea antes la carpeta de destino. Si el proyecto ya existe, **el comando sobresc
 ├─ .markdownlint-cli2.jsonc
 ├─ esquemas/
 │  ├─ web-pwa-ts/                 # esquema publicado
-│  └─ lambda-aws-python/          # esquema publicado
+│  ├─ lambda-aws-python/          # esquema publicado
+│  └─ cli-python/                 # esquema publicado
 └─ sistema-visual-normalizado/    # copia inicial de Olivar
 ```
 

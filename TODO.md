@@ -30,7 +30,7 @@
 
 ## 2. Catálogo
 
-El 00 y el 01 están publicados. Los otros once directorios siguen vacíos con `.gitkeep` y en **Pendiente**.
+El 00, el 01 y el 02 están publicados. Los otros diez directorios siguen vacíos con `.gitkeep` y en **Pendiente**.
 
 ### Base
 
@@ -40,7 +40,7 @@ El 00 y el 01 están publicados. Los otros once directorios siguen vacíos con `
 ### Propios
 
 - [x] **01 · lambda-aws-python** — `esquemas/lambda-aws-python/` — Lambda AWS · Python — **Hecho**
-- [ ] **02 · cli-python** — `esquemas/cli-python/` — CLI · Python — **Pendiente**
+- [x] **02 · cli-python** — `esquemas/cli-python/` — CLI · Python — **Hecho**
 - [ ] **03 · escritorio-tkinter-python** — `esquemas/escritorio-tkinter-python/` — Escritorio · Python/Tkinter (binding `ttk` + Abel TTF) — **Pendiente**
 
 ### Prioridad alta
