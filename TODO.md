@@ -30,7 +30,7 @@
 
 ## 2. Catálogo
 
-El 00, el 01, el 02, el 03, el 04, el 05, el 06, el 07, el 08 y el 09 están publicados. Los otros tres directorios siguen vacíos con `.gitkeep` y en **Pendiente**.
+El 00, el 01, el 02, el 03, el 04, el 05, el 06, el 07, el 08, el 09 y el 10 están publicados. Los otros dos directorios siguen vacíos con `.gitkeep` y en **Pendiente**.
 
 ### Base
 
@@ -54,7 +54,7 @@ El 00, el 01, el 02, el 03, el 04, el 05, el 06, el 07, el 08 y el 09 están pub
 ### Prioridad media
 
 - [x] **09 · extension-navegador-ts** — `esquemas/extension-navegador-ts/` — Extensión de navegador · TypeScript — **Hecho**
-- [ ] **10 · etl-datos-python** — `esquemas/etl-datos-python/` — Datos/ETL · Python — **Pendiente**
+- [x] **10 · etl-datos-python** — `esquemas/etl-datos-python/` — Datos/ETL · Python — **Hecho**
 - [ ] **11 · servidor-mcp-python** — `esquemas/servidor-mcp-python/` — Servidor MCP · Python — **Pendiente**
 - [ ] **12 · iac-aws** — `esquemas/iac-aws/` — Infraestructura AWS · CDK Python (datos, IA y automatización) — **Pendiente**
 
