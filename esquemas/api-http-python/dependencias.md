@@ -43,6 +43,8 @@ Criterios mínimos, todos obligatorios:
 | `sqlalchemy` | Runtime | Persistencia y unidad de trabajo |
 | `alembic` | Runtime | Migraciones del esquema |
 | `psycopg[binary]` | Runtime | Driver PostgreSQL |
+| `pyjwt[crypto]` | Runtime, si hay JWT | Validación de tokens y JWKS |
+| `argon2-cffi` | Runtime, si hay contraseñas | Hash de contraseñas |
 | `pytest` + `pytest-cov` | Desarrollo | Pruebas y cobertura |
 | `httpx` | Desarrollo | Cliente de pruebas de la API |
 | `testcontainers[postgres]` | Desarrollo | PostgreSQL efímero en integración |
@@ -51,7 +53,7 @@ Criterios mínimos, todos obligatorios:
 | `pip-audit` | Desarrollo | Auditoría de dependencias |
 | `hatchling` | Desarrollo | Construcción del paquete |
 
-`asyncpg` no se incluye: el esquema usa SQLAlchemy síncrono con `psycopg`. Si el proyecto adopta async, se cambia el driver y se justifica.
+`asyncpg` no se incluye: el esquema usa SQLAlchemy síncrono con `psycopg`. Si el proyecto adopta async, se cambia el driver y se justifica. `pyjwt` y `argon2-cffi` solo se instalan si el servicio valida tokens o gestiona contraseñas; si delega la autenticación en un proveedor, se valida el JWT con JWKS y no se añade hashing propio.
 
 ## Sustituibles
 
