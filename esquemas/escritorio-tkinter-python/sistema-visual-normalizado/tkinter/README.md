@@ -33,7 +33,7 @@ raiz.mainloop()
 
 - **Windows:** `tema.py` registra `Abel-Regular.ttf` de forma privada con `AddFontResourceExW`; no requiere instalar la fuente en el sistema.
 - **Linux y macOS:** Tk no carga fuentes desde un fichero. Instala `Abel-Regular.ttf` en el sistema o deja que el tema use la familia de respaldo (`Segoe UI` o la del sistema).
-- Si Abel no está disponible, el tema funciona con la familia de respaldo y mantiene la paleta y las métricas.
+- Si Abel no está disponible, el tema funciona con la familia de respaldo (`Segoe UI` en Windows, `Helvetica` en macOS, `DejaVu Sans` en Linux) y mantiene la paleta y las métricas.
 
 ## Paleta
 

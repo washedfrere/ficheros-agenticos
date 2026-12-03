@@ -45,7 +45,13 @@ PALETA: dict[str, str] = {
     "aviso_texto": "#4ad9d6",
 }
 
-FAMILIA_RESPALDO = "Segoe UI"
+FAMILIA_RESPALDO = (
+    "Segoe UI"
+    if sys.platform == "win32"
+    else "Helvetica"
+    if sys.platform == "darwin"
+    else "DejaVu Sans"
+)
 TAMANO_CUERPO = 10
 TAMANO_SUBTITULO = 14
 TAMANO_TITULO = 20
@@ -76,7 +82,7 @@ def aplicar_tema(raiz: tk.Tk) -> None:
     """Aplica la paleta y los estilos de Olivar a una ventana Tk."""
     familia = registrar_abel(raiz)
     raiz.configure(background=PALETA["fondo"])
-    raiz.option_add("*Font", (familia, TAMANO_CUERPO))
+    raiz.option_add("*Font", f"{{{familia}}} {TAMANO_CUERPO}")
 
     estilo = ttk.Style(raiz)
     estilo.theme_use("clam")

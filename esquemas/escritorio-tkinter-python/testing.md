@@ -76,7 +76,7 @@ import tkinter as tk
 import pytest
 
 from interfaz.modelos_vista import ModeloTablero
-from interfaz.tema import aplicar_tema
+from interfaz.tema import PALETA, aplicar_tema
 
 
 def prueba_cuenta_tareas_pendientes() -> None:
@@ -92,7 +92,7 @@ def prueba_la_ventana_aplica_el_tema() -> None:
 
     aplicar_tema(raiz)
 
-    assert raiz.cget("background") == "#2f2604"
+    assert raiz.cget("background") == PALETA["fondo"]
 
     raiz.destroy()
 ```
