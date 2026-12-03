@@ -1,6 +1,6 @@
 # Plan — Sustituir `SKILL.md` por un documento normal
 
-> **Estado:** aplicado en el commit de este cambio; pendiente de revisión y ok del usuario.
+> **Estado:** aplicado en el commit de este cambio; revisado y aprobado por el usuario.
 >
 > **Alcance:** 14 copias del sistema visual (raíz + 13 esquemas), 23 referencias en los README de los esquemas y el README raíz.
 >
@@ -64,7 +64,7 @@ La decisión es convertirlo en un documento normal, `sistema-visual.md`, sin met
 - [x] 23 referencias nuevas en los README; 158 enlaces locales sin rotos.
 - [x] 132 ficheros Markdown con 0 incidencias de lint.
 - [x] `git diff --check` sin errores.
-- [ ] Revisión del usuario y ok al cambio.
+- [x] Revisión del usuario y ok al cambio.
 
 ## Decisiones
 
@@ -74,4 +74,4 @@ La decisión es convertirlo en un documento normal, `sistema-visual.md`, sin met
 
 ## Pendiente
 
-- Revisión del cambio por el usuario. Si hay ajustes, se harán en un commit posterior a este.
+- Ninguno. Revisión aprobada por el usuario.
