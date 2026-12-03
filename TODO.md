@@ -35,13 +35,13 @@ Los doce directorios nuevos existen vacíos con `.gitkeep`; el 00 sigue en la ra
 
 ### Propios
 
-- [ ] **01 · lambda-aws-python** — `esquemas/lambda-aws-python/` — Lambda AWS · Python (por confirmar) — **Pendiente**
-- [ ] **02 · cli-python** — `esquemas/cli-python/` — CLI · Python (por confirmar) — **Pendiente**
+- [ ] **01 · lambda-aws-python** — `esquemas/lambda-aws-python/` — Lambda AWS · Python  — **Pendiente**
+- [ ] **02 · cli-python** — `esquemas/cli-python/` — CLI · Python  — **Pendiente**
 - [ ] **03 · escritorio-tkinter-python** — `esquemas/escritorio-tkinter-python/` — Escritorio · Python/Tkinter — **Pendiente**
 
 ### Prioridad alta
 
-- [ ] **04 · api-http-python** — `esquemas/api-http-python/` — API HTTP · Python (FastAPI, por confirmar) — **Pendiente**
+- [ ] **04 · api-http-python** — `esquemas/api-http-python/` — API HTTP · Python (FastAPI) — **Pendiente**
 - [ ] **05 · bot-telegram-python** — `esquemas/bot-telegram-python/` — Bot · Python/Telegram — **Pendiente**
 - [ ] **06 · tarea-programada-python** — `esquemas/tarea-programada-python/` — Automatización programada · Python — **Pendiente**
 - [ ] **07 · sitio-contenido-ts** — `esquemas/sitio-contenido-ts/` — Sitio de contenido · TypeScript — **Pendiente**
@@ -52,7 +52,7 @@ Los doce directorios nuevos existen vacíos con `.gitkeep`; el 00 sigue en la ra
 - [ ] **09 · extension-navegador-ts** — `esquemas/extension-navegador-ts/` — Extensión de navegador · TypeScript — **Pendiente**
 - [ ] **10 · etl-datos-python** — `esquemas/etl-datos-python/` — Datos/ETL · Python — **Pendiente**
 - [ ] **11 · servidor-mcp-python** — `esquemas/servidor-mcp-python/` — Servidor MCP · Python — **Pendiente**
-- [ ] **12 · iac-aws** — `esquemas/iac-aws/` — Infraestructura AWS · Terraform o CDK (por confirmar) — **Pendiente**
+- [ ] **12 · iac-aws** — `esquemas/iac-aws/` — Infraestructura AWS · CDK — **Pendiente**
 
 ## 3. Definición de hecho
 
@@ -74,7 +74,6 @@ Aplica a cada esquema, sin excepción.
 
 - Deriva entre copias: revisar el sistema visual y los documentos al cerrar cada esquema.
 - Catálogo inflado: 13 es el máximo; cada esquema extra cuesta mantenimiento.
-- Stacks supuestos: Lambda, CLI, API e IaC están por confirmar.
 - Tkinter no usa CSS: exige binding propio y Abel en TTF.
 - Esqueletos que no compilan: la CI y la prueba de copia son obligatorias.
 
