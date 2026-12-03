@@ -90,7 +90,6 @@ Crea antes la carpeta de destino. Si el proyecto ya existe, **el comando sobresc
 ```text
 .
 ├─ README.md                      # este catálogo
-├─ TODO.md                        # plan y estado de los 13 esquemas
 ├─ LICENSE
 ├─ .github/
 │  ├─ scripts/check-links.mjs
@@ -117,7 +116,7 @@ Crea antes la carpeta de destino. Si el proyecto ya existe, **el comando sobresc
 
 - Un cambio de regla entra por *pull request* en este repositorio, con el ejemplo que lo justifica.
 - Los esquemas se actualizan aquí; los proyectos no mantienen variantes locales.
-- Al publicar un esquema, se añade a la tabla de publicados y se marca en [TODO.md](TODO.md).
+- Al publicar un esquema, se añade a la tabla de publicados.
 - El CI global debe pasar antes de fusionar.
 
 ## Licencia
